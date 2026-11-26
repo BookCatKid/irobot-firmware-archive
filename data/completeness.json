@@ -378,6 +378,18 @@
       "candidate_families": [
         "205"
       ],
+      "disposition": "unresolved-no-completed-disposition-rule",
+      "evidence_files": [],
+      "note": "No completed evidence-backed disposition rule has been recorded for this source yet.",
+      "release_evidence_classification": "official-ota-release-evidence-unrecovered",
+      "source_name": "roomba-200",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/20550",
+      "version": "9.4.9"
+    },
+    {
+      "candidate_families": [
+        "205"
+      ],
       "disposition": "unresolved-package-skeleton-after-bounded-search",
       "evidence_files": [
         "modern-fixed-branch-build-sweep-2026-08-30.json",
@@ -1127,6 +1139,16 @@
       "source_name": "roomba-100",
       "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/10550",
       "version": "3.1.16"
+    },
+    {
+      "candidate_families": [
+        "205"
+      ],
+      "classification": "official-ota-release-evidence-unrecovered",
+      "release_date_text": "10/08/2026",
+      "source_name": "roomba-200",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/20550",
+      "version": "9.4.9"
     },
     {
       "candidate_families": [
@@ -5659,11 +5681,11 @@
     "historical_software_state_count": 14,
     "historical_state_only_count": 14,
     "independently_proven_missing_ota_artifact_count": 0,
-    "known_evidence_disposition_coverage_percent": 100.0,
+    "known_evidence_disposition_coverage_percent": 98.08,
     "official_factory_state_only_count": 6,
-    "official_gap_disposition_count": 51,
-    "official_gap_undispositioned_count": 0,
-    "official_release_evidence_gap_count": 48,
+    "official_gap_disposition_count": 52,
+    "official_gap_undispositioned_count": 1,
+    "official_release_evidence_gap_count": 49,
     "official_release_unresolved_family_count": 3,
     "platform_mapping_gap_count": 6,
     "recorded_negative_probe_count": 104670,
