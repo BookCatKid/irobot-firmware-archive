@@ -585,6 +585,18 @@
       "candidate_families": [
         "705"
       ],
+      "disposition": "unresolved-no-completed-disposition-rule",
+      "evidence_files": [],
+      "note": "No completed evidence-backed disposition rule has been recorded for this source yet.",
+      "release_evidence_classification": "official-ota-release-evidence-unrecovered",
+      "source_name": "roomba-max-700",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/70550",
+      "version": "9.4.9"
+    },
+    {
+      "candidate_families": [
+        "705"
+      ],
       "disposition": "unresolved-package-skeleton-after-bounded-search",
       "evidence_files": [
         "705-expanded-official-gap-field-sweep-2026-08-30.json",
@@ -827,13 +839,13 @@
       "version": "4.50"
     }
   ],
-  "generated_at": "2026-11-26T17:44:00.970346+00:00",
+  "generated_at": "2026-12-02T04:28:04.596968+00:00",
   "method": "Every official release-note entry whose bytes are not currently recovered receives a separate evidence-backed disposition. A tested filename/skeleton disposition means only that the documented search space has been exhausted; it is not proof that a historical artifact never existed.",
   "schema": 1,
   "summary": {
     "dispositioned_gap_entry_count": 51,
-    "gap_entry_count": 52,
-    "known_evidence_disposition_coverage_percent": 98.08,
-    "undispositioned_gap_entry_count": 1
+    "gap_entry_count": 53,
+    "known_evidence_disposition_coverage_percent": 96.23,
+    "undispositioned_gap_entry_count": 2
   }
 }

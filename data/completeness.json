@@ -774,6 +774,18 @@
       "candidate_families": [
         "705"
       ],
+      "disposition": "unresolved-no-completed-disposition-rule",
+      "evidence_files": [],
+      "note": "No completed evidence-backed disposition rule has been recorded for this source yet.",
+      "release_evidence_classification": "official-ota-release-evidence-unrecovered",
+      "source_name": "roomba-max-700",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/70550",
+      "version": "9.4.9"
+    },
+    {
+      "candidate_families": [
+        "705"
+      ],
       "disposition": "unresolved-package-skeleton-after-bounded-search",
       "evidence_files": [
         "705-expanded-official-gap-field-sweep-2026-08-30.json",
@@ -1389,6 +1401,16 @@
       "source_name": "roomba-plus-500",
       "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/50550",
       "version": "6.2.5"
+    },
+    {
+      "candidate_families": [
+        "705"
+      ],
+      "classification": "official-ota-release-evidence-unrecovered",
+      "release_date_text": "11.04.2026",
+      "source_name": "roomba-max-700",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/70550",
+      "version": "9.4.9"
     },
     {
       "candidate_families": [
@@ -5681,11 +5703,11 @@
     "historical_software_state_count": 14,
     "historical_state_only_count": 14,
     "independently_proven_missing_ota_artifact_count": 0,
-    "known_evidence_disposition_coverage_percent": 98.08,
+    "known_evidence_disposition_coverage_percent": 96.23,
     "official_factory_state_only_count": 6,
-    "official_gap_disposition_count": 52,
-    "official_gap_undispositioned_count": 1,
-    "official_release_evidence_gap_count": 49,
+    "official_gap_disposition_count": 53,
+    "official_gap_undispositioned_count": 2,
+    "official_release_evidence_gap_count": 50,
     "official_release_unresolved_family_count": 3,
     "platform_mapping_gap_count": 6,
     "recorded_negative_probe_count": 104670,

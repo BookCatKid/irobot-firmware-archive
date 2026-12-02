@@ -2222,6 +2222,19 @@
       "candidate_families": [
         "705"
       ],
+      "classification": "official-ota-release-evidence-unrecovered",
+      "factory_only": false,
+      "factory_reason": null,
+      "matching_catalog_rows": [],
+      "release_date_text": "11.04.2026",
+      "source_name": "roomba-max-700",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/70550",
+      "version": "9.4.9"
+    },
+    {
+      "candidate_families": [
+        "705"
+      ],
       "classification": "recovered-release",
       "factory_only": false,
       "factory_reason": null,
@@ -2918,7 +2931,7 @@
     }
   ],
   "errors": [],
-  "generated_at": "2026-11-26T17:44:00.910291+00:00",
+  "generated_at": "2026-12-02T04:28:04.551780+00:00",
   "method": "Explicit iRobot support-page Version headings are treated as independent release evidence. Dotted dates are ignored. Entries explicitly identified as factory-only/no-OTA are software-state evidence only and are excluded from unrecovered OTA-artifact counts.",
   "schema": 1,
   "sources": [
@@ -2994,7 +3007,7 @@
       "candidate_families": [
         "705"
       ],
-      "entry_count": 15,
+      "entry_count": 16,
       "name": "roomba-max-700",
       "url": "https://homesupport.irobot.com/articles/en_US/Knowledge/70550"
     },
@@ -3039,9 +3052,9 @@
     }
   ],
   "summary": {
-    "entry_count": 159,
+    "entry_count": 160,
     "factory_state_only_count": 6,
-    "official_ota_release_evidence_unrecovered_count": 49,
+    "official_ota_release_evidence_unrecovered_count": 50,
     "official_ota_release_evidence_unresolved_family_count": 3,
     "recovered_release_count": 101,
     "source_count": 14,
