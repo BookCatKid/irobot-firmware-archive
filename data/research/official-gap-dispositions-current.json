@@ -489,6 +489,18 @@
       "candidate_families": [
         "505"
       ],
+      "disposition": "unresolved-no-completed-disposition-rule",
+      "evidence_files": [],
+      "note": "No completed evidence-backed disposition rule has been recorded for this source yet.",
+      "release_evidence_classification": "official-ota-release-evidence-unrecovered",
+      "source_name": "roomba-plus-500",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/50550",
+      "version": "9.4.9"
+    },
+    {
+      "candidate_families": [
+        "505"
+      ],
       "disposition": "unresolved-package-skeleton-after-bounded-search",
       "evidence_files": [
         "505-older-official-gap-field-sweep-2026-08-30.json",
@@ -580,6 +592,18 @@
       "source_name": "roomba-plus-500",
       "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/50550",
       "version": "6.2.5"
+    },
+    {
+      "candidate_families": [
+        "705"
+      ],
+      "disposition": "unresolved-no-completed-disposition-rule",
+      "evidence_files": [],
+      "note": "No completed evidence-backed disposition rule has been recorded for this source yet.",
+      "release_evidence_classification": "official-ota-release-evidence-unrecovered",
+      "source_name": "roomba-max-700",
+      "source_url": "https://homesupport.irobot.com/articles/en_US/Knowledge/70550",
+      "version": "10.7.1"
     },
     {
       "candidate_families": [
@@ -839,13 +863,13 @@
       "version": "4.50"
     }
   ],
-  "generated_at": "2026-12-02T04:28:04.596968+00:00",
+  "generated_at": "2026-12-15T03:36:46.036781+00:00",
   "method": "Every official release-note entry whose bytes are not currently recovered receives a separate evidence-backed disposition. A tested filename/skeleton disposition means only that the documented search space has been exhausted; it is not proof that a historical artifact never existed.",
   "schema": 1,
   "summary": {
     "dispositioned_gap_entry_count": 51,
-    "gap_entry_count": 53,
-    "known_evidence_disposition_coverage_percent": 96.23,
-    "undispositioned_gap_entry_count": 2
+    "gap_entry_count": 55,
+    "known_evidence_disposition_coverage_percent": 92.73,
+    "undispositioned_gap_entry_count": 4
   }
 }
